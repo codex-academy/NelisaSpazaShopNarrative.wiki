@@ -1,4 +1,5 @@
-# Features and Stories for Nelisa's Spaza Shop
+# Product Backlog
+## Features and Stories for Nelisa's Spaza Shop
 
 ###Feature: Nelisa wants to know what to order in bulk
 Stories:
@@ -61,7 +62,7 @@ Stories:
 * Nelisa wants two different roles for authorised users - one role for people who can only see sales reports and another role for an administrator that can do everything in the system.
  * After logging in, the site should remember the person’s credentials.
 
-### Feature: Nelisa wants to the navigation to be simpler
+### Feature: Nelisa wants the navigation to be simpler
 
 * Nelisa wants her experience more seamless with less visible screen refreshes.
 * Nelisa wants to view the products list screen with a very smooth transition when searching for products by product name or category.
