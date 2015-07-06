@@ -1,5 +1,7 @@
+Feature: Nelisa wants to find out what is profitable
+
 ## Notes
-* Earnings is defined as the sales price less the purchase price
+* Earnings is defined as the total income from sales 
 
 ### Acceptance Criteria
 
