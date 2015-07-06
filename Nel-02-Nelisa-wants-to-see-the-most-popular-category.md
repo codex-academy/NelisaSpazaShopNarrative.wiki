@@ -5,11 +5,11 @@
 ### Acceptance Criteria
 Use a test framework to prove your function works
 
-The correct results should:
+The correct results **should**:
 * Show the category name
 * Show the total sales for that category
 
-The results should not:
+The results **should not**:
 * Show other categories or their totals
 
 ### Definition of Done
