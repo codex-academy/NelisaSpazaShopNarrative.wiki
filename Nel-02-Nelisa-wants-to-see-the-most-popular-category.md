@@ -11,3 +11,7 @@ The correct results should:
 
 The results should not:
 * Show other categories or their totals
+
+### Definition of Done
+* All tests are passing
+* The results are displayed in the terminal
