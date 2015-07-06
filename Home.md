@@ -41,23 +41,25 @@ Stories:
 * Which supplier is supplying the most popular product.
 * Which supplier is supplying the most profitable product.
 
-### Feature: Nelisa wants to adds data
+### Feature: Nelisa wants to add new products
+Nelisa and Xolani are happy with the information they are seeing, but her purchase and sales info is out of date.
+Nelisa wants to add new products to her purchase and sales history.
 
 Stories:
-* Add support for adding products and product categories
-* Add support for adding sales data
-* Add support for adding purchase data
-* Be sure that all the add screens have data validation
-* Add Update and Delete support for all the above screens
+* Nelisa wants to add new products
+* Nelisa wants to capture new sales data
+* Nelisa wants to capture new purchase data
+* Nelisa wants to update products, sales and purchase information
+* Nelisa wants to delete products, sales and purchase information
  
 ### Feature: Nelisa wants to limit access to her shop’s data
 
 Now that the system is working so well and Xolani can add products, purchase and sales data to the system, Nelisa is concerned about what different people can do in the system. She wants administrators to be able to add new data and others only to access the reporting functionality in the system.
 
 Stories:
-* Administrators can only use the system once they are logged in.
-* Add two roles to the system - one roles for people who can only see sales reports and another role for an administrator that can do everything in the system.
-* After logging in, the site should remember the person’s credentials.
+* Nelisa wants administrators to log in before they can use the system
+* Nelisa wants two different roles for authorised users - one role for people who can only see sales reports and another role for an administrator that can do everything in the system.
+ * After logging in, the site should remember the person’s credentials.
 
 ### Feature: Nelisa wants to the navigation to be simpler
 
