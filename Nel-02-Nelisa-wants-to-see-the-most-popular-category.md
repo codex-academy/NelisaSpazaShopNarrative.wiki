@@ -14,4 +14,4 @@ The results **should not**:
 
 ### Definition of Done
 * All tests are passing
-* The results are displayed in the terminal
+* A utility program should print the story results to the console
