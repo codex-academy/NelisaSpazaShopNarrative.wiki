@@ -4,9 +4,12 @@
 
 ### Acceptance Criteria
 
-The correct results should:
-* Be displayed in the terminal
-* Show the product name the total number of each sold in the month
+The correct results **should**:
+* Show the most popular product name the total number sold in the month
 
-The correct results should not:
+The correct results **should not**:
 * Include the least selling products
+
+### Definition of Done
+* All tests are passing
+* The results are displayed in the terminal
