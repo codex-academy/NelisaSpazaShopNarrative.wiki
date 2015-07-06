@@ -3,11 +3,8 @@
 ###Feature: Nelisa wants to know what to order in bulk
 Stories:
 * Nelisa wants to see the most popular product
-  * How do we know the answer is right?
 * Nelisa wants to see the most popular category
-  * Use a test framework to prove your function works*
 * Nelisa wants to see the least popular product & category 
-  * always use a test framework!
  
 Hint: You will need to capture the sales data in order to do these stories
 
