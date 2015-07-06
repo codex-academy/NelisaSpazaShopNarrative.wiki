@@ -12,5 +12,6 @@ The results **should not**:
 * Show other categories
 
 ### Definition of Done
+* Use a test framework to prove your function works
 * All tests are passing
 * A utility program should print the story results to the console
