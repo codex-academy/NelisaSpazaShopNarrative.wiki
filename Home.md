@@ -4,19 +4,19 @@
 ###Feature: Nelisa wants to know what to order in bulk
 Stories:
 * [Nel01](https://github.com/codex-academy/codeX_ReleaseOneNarrative/wiki/Nel01-Nelisa-wants-to-see-the-most-popular-product)
-* Nelisa wants to see the most popular category
-* Nelisa wants to see the least popular product & category 
+* [Nelisa wants to see the most popular category](https://github.com/codex-academy/codeX_ReleaseOneNarrative/wiki/Nel02-Nelisa-wants-to-see-the-most-popular-category)
+* [Nelisa wants to see the least popular product & category ](https://github.com/codex-academy/codeX_ReleaseOneNarrative/wiki/Nel03-Nelisa-wants-to-see-the-least-popular-product-&-category)
  
 Hint: You will need to capture the sales data in order to do these stories
 
 ### Feature: Nelisa wants to find out what is profitable
 Stories:
-* Nelisa wants to see the earnings per category & product
-* Nelisa wants to see the most profitable product & category
+* [Nelisa wants to see the earnings per category & product](https://github.com/codex-academy/codeX_ReleaseOneNarrative/wiki/Nel04-Nelisa-wants-to-see-the-earnings-per-category-&-product)
+* [Nelisa wants to see the most profitable product & category](https://github.com/codex-academy/codeX_ReleaseOneNarrative/wiki/Nel05-Nelisa-wants-to-see-the-most-profitable-product-&-category)
 
 ### Feature: Xolani wants to find out trends over time
 Story:
-* Xolani wants to see the most regular sales 
+* [Xolani wants to see the most regular sales](https://github.com/codex-academy/codeX_ReleaseOneNarrative/wiki/Nel06-Xolani-wants-to-see-the-most-regular-sales) 
  
 Hint: You will need to capture the purchase data in order to calculate stock levels.
 
