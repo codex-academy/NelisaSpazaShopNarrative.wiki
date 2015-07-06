@@ -3,7 +3,7 @@
 
 ###Feature: Nelisa wants to know what to order in bulk
 Stories:
-* Nelisa wants to see the most popular product
+* [Nel01](https://github.com/codex-academy/codeX_ReleaseOneNarrative/wiki/Nel01-Nelisa-wants-to-see-the-most-popular-product)
 * Nelisa wants to see the most popular category
 * Nelisa wants to see the least popular product & category 
  
