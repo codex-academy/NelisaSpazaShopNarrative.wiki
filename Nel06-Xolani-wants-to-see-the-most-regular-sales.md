@@ -2,13 +2,12 @@ Feature: Xolani wants to find out trends over time
 
 ## Notes
 * You will need to capture the purchase data in order to calculate stock levels.
-* "Regular" is defined as how many days in a week it is sold
-* Calculate over 4 weeks
+* "Regular" is defined as how many days the product is sold in each week
 
 ### Acceptance Criteria
 
 The results **should**:
-* 
+* Show the results for each week of sales data
 * 
 
 The results **should not**:
