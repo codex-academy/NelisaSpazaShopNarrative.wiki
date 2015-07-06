@@ -1,0 +1,16 @@
+## Notes
+* This story needs to be separated into two separate stories
+
+### Acceptance Criteria
+
+The results **should**:
+* Show the least popular product and the total number sold in the month
+* Show the least popular category and the total number sold in the month
+
+The results **should not**:
+* Show other products
+* Show other categories
+
+### Definition of Done
+* All tests are passing
+* The results are displayed in the terminal
