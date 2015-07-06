@@ -13,7 +13,7 @@ The results **should**:
 * Product names should be grouped under their category names
 
 The results **should not**:
-* Show the sales or purchase price
+* Show the sales price
 * Show the total items sold
 
 ### Definition of Done
