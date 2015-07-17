@@ -4,7 +4,7 @@
 In order to know what to purchase in bulk,
 Nelisa wants to see which product has sold the most items.
 
-## Notes
+### Notes
 * The most popular product is defined as the product that has **sold the most items**
 * For now, she just wants to know the names of the products, she does not need to view them online.
 
