@@ -1,3 +1,5 @@
+**Feature:** Nelisa wants to know what to order in bulk
+
 ##Story
 In order to know which products she should not buy in bulk,
 Nelisa wants to see which product and which category sell the least items in total.
