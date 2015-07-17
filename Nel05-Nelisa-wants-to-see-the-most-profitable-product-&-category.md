@@ -3,7 +3,7 @@
 In order to see where her profits are coming from,
 Nelisa wants to see which product and category have the highest profits
 
-## Notes
+### Notes
 * Profit is defined as the sales price less the purchase price
 * This story needs to be separated into two separate stories
 
