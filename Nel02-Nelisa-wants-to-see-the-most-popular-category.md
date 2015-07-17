@@ -1,3 +1,7 @@
+##Story
+In order to know which kinds of items to purchase in bulk, 
+Nelisa wants to see the category of products that sells the most items.
+
 ## Notes
 * The data does not yet include category
 * Nelisa has asked you to assign categories for each product
