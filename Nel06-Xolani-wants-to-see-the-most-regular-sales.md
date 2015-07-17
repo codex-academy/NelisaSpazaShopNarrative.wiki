@@ -1,4 +1,7 @@
-Feature: Xolani wants to find out trends over time
+**Feature:** Xolani wants to find out trends over time
+##Story
+In order to know which products he can keep in bulk, 
+Xolani wants to see the products that sell most regularly
 
 ## Notes
 * You will need to capture the purchase data in order to calculate stock levels.
