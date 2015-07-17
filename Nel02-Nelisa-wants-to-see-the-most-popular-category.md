@@ -1,6 +1,6 @@
 ##Story
 In order to know which kinds of items to purchase in bulk, 
-Nelisa wants to see the category of products that sells the most items.
+Nelisa wants to see the category of products that sells the most items in total.
 
 ## Notes
 * The data does not yet include category
