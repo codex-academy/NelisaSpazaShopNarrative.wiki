@@ -1,4 +1,7 @@
 **Feature:** Nelisa wants to find out what is profitable
+##Story
+In order to see where her profits are coming from,
+Nelisa wants to see which product and category have the highest profits
 
 ## Notes
 * Profit is defined as the sales price less the purchase price
