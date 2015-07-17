@@ -1,4 +1,7 @@
 Feature: Nelisa wants to find out what is profitable
+##Story
+In order to see which products result in the most cash over a month,
+Nelisa wants to see which product and category produce the highest sales amount
 
 ## Notes
 * Earnings is defined as the total income from sales 
