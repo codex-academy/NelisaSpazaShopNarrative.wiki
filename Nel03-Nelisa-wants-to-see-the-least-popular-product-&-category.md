@@ -4,7 +4,7 @@
 In order to know which products she should not buy in bulk,
 Nelisa wants to see which product and which category sell the least items in total.
 
-##Notes
+###Notes
 * This story needs to be separated into two separate stories
 
 ### Acceptance Criteria
